@@ -10,6 +10,12 @@ This system was created to ensure that, in the event of a security breach, live 
 - Continues anonymizing during short detection dropouts
 - Runs in real time on consumer hardware
 
+## Demo
+
+Short demonstration of real-time face anonymization with tracking-based recovery:
+
+https://github.com/Olivers-L/face-anonymizer/blob/main/media/demo.mp4
+
 ## Dependencies
 - Python 3.10  
 - OpenCV  
